@@ -7,12 +7,12 @@
 
 [Academic homepage](https://townzc.github.io/) &nbsp; · &nbsp; [Publications](https://townzc.github.io/#research) &nbsp; · &nbsp; [CV](https://townzc.github.io/assets/docs/Zhice_Tang_cv.pdf)
 
-I’m an AI undergraduate at **Chongqing University**. In fall 2026, I studied language model reasoning as a visiting student at **UC Berkeley**. I also work with researchers at **Stony Brook University** on EEG foundation models.
+I’m an AI undergraduate at **Chongqing University**. I spent fall 2026 at **UC&nbsp;Berkeley** studying how language models learn to reason. I also work with researchers at **Stony Brook University** on EEG foundation models.
 
 ### Research
 
-- **[Reasoning and post-training](https://github.com/Townzc/2P1R_Reasoning_Post)** · With a fixed training budget, should a model see more problems or more solutions to each problem?
-- **[GASP-SAM](https://github.com/Townzc/GASP-SAM)** · We guide SAM with text and geometry to segment abdominal organs in CT scans. [ICONIP 2026 · Oral · PDF](https://townzc.github.io/assets/docs/GASP-SAM_ICONIP2026_Accepted_Manuscript.pdf)
+- **[LLM post-training](https://github.com/Townzc/2P1R_Reasoning_Post)** · With a fixed budget, should we collect more problems or more solutions per problem?
+- **[GASP-SAM](https://github.com/Townzc/GASP-SAM)** · We use text and geometry to help SAM segment abdominal organs in CT scans. [ICONIP 2026 · Oral · PDF](https://townzc.github.io/assets/docs/GASP-SAM_ICONIP2026_Accepted_Manuscript.pdf)
 - **[EEG generation](https://townzc.github.io/#research)** · Our model uses mean-field flow to generate EEG signals in a single step.
 
 ### Open source
